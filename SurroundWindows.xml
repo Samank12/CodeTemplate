@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="Surround Windows" surround="true" invoke="manual">
+		<description>
+			Places {$IFDEF} around code for the MSWINDOWS define
+		</description>
+		<author>
+			Embarcader
+		</author>
+		<code language="Delphi"  delimiter="|" ><![CDATA[{$IFDEF MSWINDOWS}
+|selected|
+{$ENDIF}]]>
+		</code>
+	</template>
+</codetemplate>

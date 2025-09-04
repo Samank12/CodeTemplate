@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="ifnil" invoke="auto">
+		<description>
+			Creates code that checks for nil and then creates an instance if needed
+		</description>
+		<author>
+          Embarcadero Technologies
+		</author>
+        <point name="variable">
+            <text>
+                variable
+            </text>
+            <hint>
+                Variable that will be checked for nil
+            </hint>
+        </point>
+        <point name="classtype">
+            <text>
+                classtype
+            </text>
+            <hint>
+                Class name to be created
+            </hint>
+        </point>
+		<code language="Delphi" context="methodbody" delimiter="|"><![CDATA[if |variable| = nil then
+   |variable| := |classtype|.create(|end|);]]>
+		</code>
+	</template>
+</codetemplate>

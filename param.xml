@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="param" invoke="manual">
+		<description>
+			Creates an XMLDoc &lt;param&gt; tag
+		</description>
+		<author>
+			Embarcadero
+		</author>
+        <point name="paramname">
+            <text>
+                paramname
+            </text>
+            <hint>
+                Name of the Parameter
+            </hint>
+        </point>
+
+
+		<code language="Delphi" delimiter="|"><![CDATA[
+/// <param name="|paramname|">
+/// |*||end|
+/// </param>
+]]>
+		</code>
+	</template>
+</codetemplate>

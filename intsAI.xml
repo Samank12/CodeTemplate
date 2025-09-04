@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="**IntS"surround="true"  invoke="manual">
+		<description>
+			 Integer na string
+		</description>
+		<author>
+			 ja a AI
+		</author>
+		<code language="Delphi" ><![CDATA[|*|:= IntToStr($selected$); |end|]]>
+		</code>
+	</template>
+</codetemplate>
