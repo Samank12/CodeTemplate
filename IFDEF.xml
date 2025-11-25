@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="Place IFDEF" surround="true" invoke="manual">
+		<description>
+			MPlaces {$IFDEF} around code for {$NECO} define
+		</description>
+		<author>
+			Ja
+		</author>
+		<code language="Delphi"  delimiter="|" ><![CDATA[{$IFDEF }
+|selected|
+{$ENDIF}]]>
+		</code>
+	</template>
+</codetemplate>
