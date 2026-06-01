@@ -4,7 +4,7 @@
 				version="1.0.0">
 	<template name="*FreeAndNil" surround="true" invoke="manual">
 		<description>
-			zavorka kulata
+			FreeAndNil
 		</description>
 		<author>
 			Embarcadero

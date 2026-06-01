@@ -1,0 +1,14 @@
+﻿  <?xml version="1.0" encoding="utf-8" ?>
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="ApplMess" surround="true" invoke="manual">
+		<description>
+			Places proc Mesages into code
+		</description>
+		<author>
+			Embarcadero
+		</author>
+		<code language="Delphi" delimiter="|" ><![CDATA[Mesages;]]>
+		</code>
+	</template>
+</codetemplate>
