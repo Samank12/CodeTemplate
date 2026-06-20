@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
+				version="1.0.0">
+	<template name="!x>=y" surround="true" invoke="manual">
+		<description>
+			vetsi,rovno nez
+		</description>
+		<author>
+			Embarcadero
+		</author>
+		<code language="Delphi"><![CDATA[>=]]>
+		</code>
+	</template>
+</codetemplate>
