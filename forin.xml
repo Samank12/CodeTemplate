@@ -2,7 +2,7 @@
 
 <codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
 				version="1.0.0">
-	<template name="forin" surround="true" invoke="manual">
+	<template name="forin" surround="true" invoke="auto">
 		<script language="Delphi" onenter="false" onleave="false" onvalidate="true">
 			ValidateForTemplate;
 		</script>

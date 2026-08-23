@@ -2,7 +2,7 @@
 
 <codetemplate	xmlns="http://schemas.borland.com/Delphi/2005/codetemplates"
 				version="1.0.0">
-	<template name="ifeb" surround="true" invoke="manual">
+	<template name="ifeb" surround="true" invoke="auto">
 		<point name="expr">
 			<script language="Delphi">
 				InvokeCodeCompletion;
